@@ -1,0 +1,30 @@
+/* Fonts used by the demo overlay – swap for your own */
+@import url("https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Imperial+Script&family=Rubik+Dirt&display=swap");
+
+@import "tailwindcss";
+/* :root {
+  --font-display: "Hanken Grotesk", sans-serif;
+  --font-script: "Imperial Script", cursive;
+  --font-body: "Hanken Grotesk", sans-serif;
+  --font-muddy: "Rubik Dirt", system-ui;
+} */
+
+@theme {
+  --font-display: "Hanken Grotesk", sans-serif;
+  --font-script: "Imperial Script", cursive;
+  --font-body: "Hanken Grotesk", sans-serif;
+  --font-muddy: "Rubik Dirt", system-ui;
+}
+
+/* .font-display {
+  font-family: var(--font-display) !important;
+}
+.font-script {
+  font-family: var(--font-script) !important;
+}
+.font-body {
+  font-family: var(--font-body) !important;
+}
+.font-muddy {
+  font-family: var(--font-muddy) !important;
+} */
