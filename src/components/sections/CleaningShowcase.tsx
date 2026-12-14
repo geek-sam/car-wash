@@ -276,7 +276,11 @@ export default function CleaningShowcase() {
           <div className="relative mx-auto h-[640px] w-full max-w-[760px]">
             <div className="absolute  left-0 top-0 h-[640px] w-[380px]">
               {/* <Car /> */}
-              <img src="/images/car-2.avif" alt="" className="absoluteS" />
+              <img
+                src="/images/car-top-view.avif"
+                alt=""
+                className="absoluteS"
+              />
               <Hotspots active={active} />
             </div>
 

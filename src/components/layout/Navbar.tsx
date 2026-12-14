@@ -25,19 +25,52 @@ export default function Navbar() {
       }}
       className="fixed inset-x-0 top-0 z-[100] flex items-start justify-between"
     >
+      {/* <span
+        aria-hidden
+        className="absolute right-0 top- h-[24px] w-[24px]"
+        style={{
+          background:
+            "radial-gradient(circle at 0 100%, transparent 24px, #fff 24px)",
+        }}
+      /> */}
       {/* Logo */}
-      <a href="#home" className="relative z-10 ml-6 mt-5 md:ml-8 md:mt-6">
+      <a href="#home" className="relative z-10 ml-6 mt-3 md:ml-8 md:mt-4">
         <img
-          src="/images/abc-logo.svg"
+          src="/images/logo.png"
           alt="ABC Car Wash"
-          className="w-[55px] object-contain"
+          className="w-[145px] object-contain"
         />
       </a>
 
       {/* Desktop Navbar */}
       <div className="relative hidden h-[88px] w-[min(686px,65vw)] md:block">
         {/* Custom SVG Background */}
-        <NavbarShape />
+        {/* ---------- Background shape ---------- */}
+        <div aria-hidden className="pointer-events-none absolute inset-0 flex">
+          {/* 1. Left cap */}
+          <svg
+            width="190"
+            height="88"
+            viewBox="0 0 190 113"
+            className="shrink-0 fill-white"
+            preserveAspectRatio="none"
+          >
+            <path d="M44 0 H190 V113 H176 C140 113 117 100 108 72 C98 30 80 2 44 0 Z" />
+          </svg>
+
+          {/* 2. Stretchy body (overlaps cap by 1px to avoid seams) */}
+          <div className="-ml-px flex-1 bg-white" />
+
+          {/* 3. Inverse corner, bottom-right */}
+          <svg
+            width="72"
+            height="62"
+            viewBox="0 0 72 62"
+            className="absolute right-0 top-full fill-white"
+          >
+            <path d="M0 0 H72 V62 C72 28 40 0 0 0 Z" />
+          </svg>
+        </div>
 
         {/* Navigation Items */}
         <nav className="absolute right-6 top-[15px] flex h-[55px] items-center gap-1.5 lg:right-6 lg:gap-3">

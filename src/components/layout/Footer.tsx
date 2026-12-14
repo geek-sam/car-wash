@@ -198,7 +198,7 @@ export default function Footer() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, amount: 0.5 }}
-          className="mt-28 border-t border-[#293746] pt-10 md:mt-44 md:pt-11"
+          className="mt-18 border-t border-[#293746] pt-10 md:mt-24 md:pt-11"
         >
           <div className="text-center text-[13px] leading-[1.8] text-[#8392A5] md:text-[16px]">
             <p>

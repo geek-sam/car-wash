@@ -65,24 +65,23 @@ export default function Philosophy() {
       id="about"
       className="relative overflow-visible bg-white px-5 py-20 md:px-8 md:py-28"
     >
+      {/* Car Image */}
+      <motion.div
+        variants={imageVariants}
+        initial="hidden"
+        animate="visible"
+        className="absolute right-0 top-0 ml-auto h-[520px] w-full overflow-visible rounded-[30px] md:absolute md:right-0 md:top-1/2 md:h-[620px] md:w-[78%] md:-translate-y-1/2 md:rounded-[40px]"
+      >
+        <img
+          src="/images/philosophy-car.avif"
+          alt="Premium automotive detailing and restoration"
+          className="h-full w-full object-cover object-center"
+          draggable={false}
+        />
+
+        {/* Image overlay */}
+      </motion.div>
       <div className="relative mx-auto flex min-h-[520px] max-w-[1600px] items-center">
-        {/* Car Image */}
-        <motion.div
-          variants={imageVariants}
-          initial="hidden"
-          animate="visible"
-          className="absolute inset-0 ml-auto h-[520px] w-full overflow-visible rounded-[30px] md:absolute md:right-0 md:top-1/2 md:h-[620px] md:w-[78%] md:-translate-y-1/2 md:rounded-[40px]"
-        >
-          <img
-            src="/images/philosophy-car.avif"
-            alt="Premium automotive detailing and restoration"
-            className="h-full w-full object-cover object-center"
-            draggable={false}
-          />
-
-          {/* Image overlay */}
-        </motion.div>
-
         {/* Glass Content Panel */}
         <motion.div
           variants={panelVariants}

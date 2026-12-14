@@ -129,15 +129,15 @@ export default function WhyChooseUs() {
 
   const benefitsY = useTransform(
     progress,
-    [0, 0.78, 1],
-    ["0vh", "0vh", "-20vh"],
+    [0, 0.68, 1],
+    ["0vh", "-10vh", "-30vh"],
   );
 
   return (
     <section
       ref={sectionRef}
       id="why-choose-us"
-      className="relative h-[250vh] bg-white"
+      className="relative h-[300vh] bg-white"
     >
       {/* Sticky viewport */}
       <div className="sticky top-0 h-screen min-h-[650px] overflow-hidden bg-white">

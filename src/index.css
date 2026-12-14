@@ -28,3 +28,9 @@
 .font-muddy {
   font-family: var(--font-muddy) !important;
 } */
+
+.text-outline {
+  color: transparent;
+  -webkit-text-stroke: 1px #1b2a4a;
+  paint-order: stroke fill;
+}

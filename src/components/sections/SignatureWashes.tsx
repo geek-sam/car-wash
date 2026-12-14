@@ -32,15 +32,17 @@ const packages = [
   },
 ];
 
-// const containerVariants: Variants = {
-//   hidden: {},
-//   visible: {
-//     transition: {
-//       staggerChildren: 0.14,
-//     },
-//   },
-// };
+// Section heading stagger
+const headerVariants: Variants = {
+  hidden: {},
+  visible: {
+    transition: {
+      staggerChildren: 0.15,
+    },
+  },
+};
 
+// General fade-up animation
 const fadeUp: Variants = {
   hidden: {
     opacity: 0,
@@ -50,22 +52,90 @@ const fadeUp: Variants = {
     opacity: 1,
     y: 0,
     transition: {
-      duration: 0.7,
+      duration: 0.75,
       ease: [0.22, 1, 0.36, 1],
     },
   },
 };
 
+// Main cards container
+// Center card renders first, followed by side cards.
+const cardsContainerVariants: Variants = {
+  hidden: {},
+  visible: {
+    transition: {
+      staggerChildren: 0.22,
+      delayChildren: 0.1,
+    },
+  },
+};
+
+// Center card animation
+const centerCardVariants: Variants = {
+  hidden: {
+    opacity: 0,
+    y: 55,
+    scale: 0.88,
+  },
+  visible: {
+    opacity: 1,
+    y: 0,
+    scale: 1,
+    transition: {
+      duration: 0.85,
+      ease: [0.22, 1, 0.36, 1],
+    },
+  },
+};
+
+// Left card comes from behind the center
+const leftCardVariants: Variants = {
+  hidden: {
+    opacity: 0,
+    x: 160,
+    scale: 0.82,
+  },
+  visible: {
+    opacity: 1,
+    x: 0,
+    scale: 1,
+    transition: {
+      duration: 1.1,
+      ease: [0.22, 1, 0.36, 1],
+    },
+  },
+};
+
+// Right card comes from behind the center
+const rightCardVariants: Variants = {
+  hidden: {
+    opacity: 0,
+    x: -160,
+    scale: 0.82,
+  },
+  visible: {
+    opacity: 1,
+    x: 0,
+    scale: 1,
+    transition: {
+      duration: 1.1,
+      ease: [0.22, 1, 0.36, 1],
+    },
+  },
+};
+
+// Card content stagger
 const cardContentVariants: Variants = {
   hidden: {},
   visible: {
     transition: {
       staggerChildren: 0.1,
-      delayChildren: 0.2,
+      delayChildren: 0.15,
     },
   },
 };
 
+// Individual feature animation
 const featureVariants: Variants = {
   hidden: {
     opacity: 0,
@@ -77,6 +147,17 @@ const featureVariants: Variants = {
     transition: {
       duration: 0.45,
       ease: "easeOut",
+    },
+  },
+};
+
+// CTA stagger
+const ctaVariants: Variants = {
+  hidden: {},
+  visible: {
+    transition: {
+      staggerChildren: 0.14,
+      delayChildren: 0.1,
     },
   },
 };
@@ -93,11 +174,15 @@ function WashCard({ item }: { item: (typeof packages)[number] }) {
     >
       {/* Popular badge */}
       {item.popular && (
-        <div className="absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-[#dce9fa] px-5 py-1.5 text-xs font-semibold tracking-wider text-[#19283a]">
+        <motion.div
+          variants={fadeUp}
+          className="absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-[#dce9fa] px-5 py-1.5 text-xs font-semibold tracking-wider text-[#19283a]"
+        >
           Most Popular
-        </div>
+        </motion.div>
       )}
 
+      {/* Package heading and price */}
       <motion.div variants={fadeUp}>
         <h3 className="text-xl font-semibold tracking-tight md:text-[22px]">
           {item.name}
@@ -108,6 +193,7 @@ function WashCard({ item }: { item: (typeof packages)[number] }) {
         </p>
       </motion.div>
 
+      {/* Divider */}
       <div
         className={`my-7 h-px w-full ${
           item.popular ? "bg-white/10" : "bg-[#e8edf2]"
@@ -141,93 +227,18 @@ function WashCard({ item }: { item: (typeof packages)[number] }) {
 }
 
 export default function SignatureWashes() {
-  const headerVariants: Variants = {
-    hidden: {},
-    visible: {
-      transition: {
-        staggerChildren: 0.16,
-      },
-    },
-  };
-
-  // Side cards begin behind the center card.
-  const sideCardLeft: Variants = {
-    hidden: {
-      opacity: 0,
-      x: 155,
-      scale: 0.84,
-    },
-    visible: {
-      opacity: 1,
-      x: 0,
-      scale: 1,
-      transition: {
-        duration: 1.05,
-        delay: 0.25,
-        ease: [0.22, 1, 0.36, 1],
-      },
-    },
-  };
-
-  const sideCardRight: Variants = {
-    hidden: {
-      opacity: 0,
-      x: -155,
-      scale: 0.84,
-    },
-    visible: {
-      opacity: 1,
-      x: 0,
-      scale: 1,
-      transition: {
-        duration: 1.05,
-        delay: 0.25,
-        ease: [0.22, 1, 0.36, 1],
-      },
-    },
-  };
-
-  const centerCard: Variants = {
-    hidden: {
-      opacity: 0,
-      y: 45,
-      scale: 0.92,
-    },
-    visible: {
-      opacity: 1,
-      y: 0,
-      scale: 1,
-      transition: {
-        duration: 0.8,
-        delay: 0.1,
-        ease: [0.22, 1, 0.36, 1],
-      },
-    },
-  };
-
-  const ctaVariants: Variants = {
-    hidden: {},
-    visible: {
-      transition: {
-        staggerChildren: 0.16,
-        delayChildren: 0.25,
-      },
-    },
-  };
-
   return (
     <section
       id="wash-menu"
       className="relative isolate overflow-hidden bg-white px-5 py-24 md:px-10 md:py-32"
     >
-      {/* Decorative tire tracks */}
-
       <div className="relative z-10 mx-auto max-w-[1165px]">
         {/* Section heading */}
         <motion.div
           variants={headerVariants}
           initial="hidden"
-          animate="visible"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.3 }}
           className="mb-20 text-center md:mb-24"
         >
           <motion.h2
@@ -246,44 +257,45 @@ export default function SignatureWashes() {
           </motion.p>
         </motion.div>
 
-        {/* Pricing cards */}
-        <div className="relative grid grid-cols-1 items-stretch gap-7 md:grid-cols-3 md:gap-3">
-          {/* Left card */}
+        {/* Pricing Cards */}
+        <motion.div
+          variants={cardsContainerVariants}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.2 }}
+          className="relative grid grid-cols-1 items-stretch gap-7 md:grid-cols-3 md:gap-3"
+        >
+          {/* CENTER CARD - Renders first */}
           <motion.div
-            variants={sideCardLeft}
-            initial="hidden"
-            animate="visible"
-            className="relative z-0"
-          >
-            <WashCard item={packages[0]} />
-          </motion.div>
-
-          {/* Center card */}
-          <motion.div
-            variants={centerCard}
-            initial="hidden"
-            animate="visible"
-            className="relative z-10 md:z-20"
+            variants={centerCardVariants}
+            className="relative z-30 md:col-start-2 md:row-start-1"
           >
             <WashCard item={packages[1]} />
           </motion.div>
 
-          {/* Right card */}
+          {/* LEFT CARD - Expands from behind center */}
           <motion.div
-            variants={sideCardRight}
-            initial="hidden"
-            animate="visible"
-            className="relative z-0"
+            variants={leftCardVariants}
+            className="relative z-10 md:col-start-1 md:row-start-1"
+          >
+            <WashCard item={packages[0]} />
+          </motion.div>
+
+          {/* RIGHT CARD - Expands from behind center */}
+          <motion.div
+            variants={rightCardVariants}
+            className="relative z-10 md:col-start-3 md:row-start-1"
           >
             <WashCard item={packages[2]} />
           </motion.div>
-        </div>
+        </motion.div>
 
         {/* Bottom CTA */}
         <motion.div
           variants={ctaVariants}
           initial="hidden"
-          animate="visible"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.3 }}
           className="mt-10 text-center md:mt-10"
         >
           <motion.h3
