@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowUpRight, Send, Menu, X } from "lucide-react";
-import NavbarShape from "../NavbarShape";
 
 const navLinks = [
   { label: "Home", href: "#home" },
