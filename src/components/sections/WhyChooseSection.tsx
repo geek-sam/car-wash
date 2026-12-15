@@ -79,11 +79,11 @@ function BenefitItem({
       }
       className="absolute z-20 flex w-[190px] flex-col items-center text-center max-md:!relative max-md:!inset-auto max-md:mx-auto max-md:w-full"
     >
-      <div className="mb-3 flex h-[58px] w-[58px] items-center justify-center rounded-full bg-[#1c2d40] text-white shadow-md">
+      <div className="mb-3 flex h-[58px] w-[58px] items-center justify-center rounded-full bg-[#420001] text-white shadow-md">
         <Icon size={25} strokeWidth={2.2} />
       </div>
 
-      <h3 className="text-[13px] font-bold text-[#1c2d40]">{item.title}</h3>
+      <h3 className="text-[13px] font-bold text-[#420001]">{item.title}</h3>
 
       <p className="mt-2 max-w-[175px] text-[11px] leading-relaxed text-[#858585]">
         {item.description}
@@ -156,7 +156,7 @@ export default function WhyChooseUs() {
           }
           className="absolute inset-x-0 top-[9%] z-10 px-5 text-center"
         >
-          <h2 className="text-[34px] font-bold tracking-[-0.045em] text-[#1c2d40] md:text-[48px] lg:text-[56px]">
+          <h2 className="text-[34px] font-bold tracking-[-0.045em] text-[#420001] md:text-[48px] lg:text-[56px]">
             Why Choose ABC Car Wash?
           </h2>
 

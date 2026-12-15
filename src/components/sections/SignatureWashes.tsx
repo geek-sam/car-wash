@@ -168,15 +168,15 @@ function WashCard({ item }: { item: (typeof packages)[number] }) {
       variants={cardContentVariants}
       className={`relative flex min-h-[390px] flex-col rounded-[32px] border p-7 md:p-8 ${
         item.popular
-          ? "border-[#d8e5f4] bg-[#1c2d40] text-white shadow-[0_15px_45px_rgba(28,45,64,0.12)]"
-          : "border-[#e7eaf0] bg-white text-[#19283a] shadow-[0_8px_30px_rgba(20,35,50,0.025)]"
+          ? "border-[#d8e5f4] bg-[#420001] text-white shadow-[0_15px_45px_rgba(28,45,64,0.12)]"
+          : "border-[#e7eaf0] bg-white text-[#420001] shadow-[0_8px_30px_rgba(20,35,50,0.025)]"
       }`}
     >
       {/* Popular badge */}
       {item.popular && (
         <motion.div
           variants={fadeUp}
-          className="absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-[#dce9fa] px-5 py-1.5 text-xs font-semibold tracking-wider text-[#19283a]"
+          className="absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-[#e0c3c3] px-5 py-1.5 text-xs font-semibold tracking-wider text-[#19283a]"
         >
           Most Popular
         </motion.div>
@@ -212,7 +212,7 @@ function WashCard({ item }: { item: (typeof packages)[number] }) {
               size={19}
               strokeWidth={2}
               className={`mt-[1px] shrink-0 ${
-                item.popular ? "text-[#c8d9ed]" : "text-[#1c2d40]"
+                item.popular ? "text-[#c8d9ed]" : "text-[#420001]"
               }`}
             />
 
@@ -243,7 +243,7 @@ export default function SignatureWashes() {
         >
           <motion.h2
             variants={fadeUp}
-            className="text-4xl font-bold tracking-[-0.045em] text-[#1c2d40] md:text-[58px]"
+            className="text-4xl font-bold tracking-[-0.045em] text-[#420001] md:text-[58px]"
           >
             Signature Washes
           </motion.h2>
@@ -317,7 +317,7 @@ export default function SignatureWashes() {
           <motion.a
             variants={fadeUp}
             href="#contact"
-            className="group mx-auto mt-5 inline-flex items-center gap-3 rounded-full bg-[#1c2d40] px-8 py-4 text-sm font-semibold text-white transition-colors duration-300 hover:bg-[#304b68]"
+            className="group mx-auto mt-5 inline-flex items-center gap-3 rounded-full bg-[#420001] px-8 py-4 text-sm font-semibold text-white transition-colors duration-300 hover:bg-[#720001]"
           >
             View full menu
             <ArrowUpRight

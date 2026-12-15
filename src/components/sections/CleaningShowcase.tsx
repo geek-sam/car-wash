@@ -60,6 +60,7 @@ const iconProps = {
   viewBox: "0 0 24 24",
   fill: "currentColor",
   "aria-hidden": true,
+  className: "text-[#420001]",
 } as const;
 
 const FEATURES: Feature[] = [
@@ -210,7 +211,7 @@ function FeatureRotator({ interval = 3200 }: { interval?: number }) {
   const f = FEATURES[i];
   return (
     <div
-      className="relative flex h-56 w-full items-center justify-center"
+      className="relative text-[#420001] flex h-56 w-full items-center justify-center"
       aria-live="off"
     >
       <AnimatePresence mode="wait">
@@ -229,7 +230,7 @@ function FeatureRotator({ interval = 3200 }: { interval?: number }) {
           className="flex max-w-[260px] flex-col items-center gap-3 text-center text-slate-900"
         >
           {f.icon}
-          <p className="text-[28px] font-extrabold leading-tight tracking-tight text-[#1b2a3d]">
+          <p className="text-[28px] font-extrabold leading-tight tracking-tight text-[#420001]">
             {f.label}
           </p>
         </motion.div>

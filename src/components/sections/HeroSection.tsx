@@ -133,7 +133,7 @@ const HeroSection = () => {
           <a
             href="#book"
             aria-label="Book appointment"
-            className="flex h-[35px] w-[35px] items-center justify-center rounded-full bg-[#1b2a4a] text-white transition-transform hover:scale-110"
+            className="flex h-[35px] w-[35px] items-center justify-center rounded-full bg-[#420001] text-white transition-transform hover:scale-110"
           >
             <svg
               width="13"

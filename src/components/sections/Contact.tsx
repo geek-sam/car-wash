@@ -83,7 +83,7 @@ const contactDetails = [
 ];
 
 const inputClass =
-  "w-full rounded-xl border border-[#e7e7e7] bg-[#f5f5f5] px-3 py-3 text-[14px] text-[#1c2d40] outline-none transition-all duration-300 placeholder:text-[#a0a0a0] focus:border-[#1c2d40] focus:bg-white focus:ring-2 focus:ring-[#1c2d40]/5";
+  "w-full rounded-xl border border-[#e7e7e7] bg-[#f5f5f5] px-3 py-3 text-[14px] text-[#420001] outline-none transition-all duration-300 placeholder:text-[#a0a0a0] focus:border-[#420001] focus:bg-white focus:ring-2 focus:ring-[#420001]/5";
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -133,7 +133,7 @@ export default function Contact() {
         >
           <motion.h2
             variants={fadeUp}
-            className="text-[42px] font-bold tracking-[-0.045em] text-[#1c2d40] md:text-[56px]"
+            className="text-[42px] font-bold tracking-[-0.045em] text-[#420001] md:text-[56px]"
           >
             Get in Touch
           </motion.h2>
@@ -244,13 +244,13 @@ export default function Contact() {
                 whileHover={{ scale: 1.01 }}
                 whileTap={{ scale: 0.98 }}
                 type="submit"
-                className="w-full rounded-xl bg-black px-6 py-3.5 text-[14px] font-semibold text-white transition-colors duration-300 hover:bg-[#1c2d40]"
+                className="w-full rounded-xl bg-[#420001] px-6 py-3.5 text-[14px] font-semibold text-white transition-colors duration-300 hover:bg-[#560000]"
               >
                 {submitted ? "Message Ready" : "Send Message"}
               </motion.button>
 
               {submitted && (
-                <p role="status" className="text-center text-xs text-[#1c2d40]">
+                <p role="status" className="text-center text-xs text-[#420001]">
                   Form validated. Connect an email service to deliver your
                   message.
                 </p>
@@ -273,13 +273,13 @@ export default function Contact() {
                   className="flex items-center gap-4"
                 >
                   {/* Icon */}
-                  <div className="flex h-[52px] w-[52px] shrink-0 items-center justify-center rounded-full bg-[#101d29] text-white md:h-[58px] md:w-[58px]">
+                  <div className="flex h-[52px] w-[52px] shrink-0 items-center justify-center rounded-full bg-[#420001] text-white md:h-[58px] md:w-[58px]">
                     <Icon size={23} strokeWidth={2} />
                   </div>
 
                   {/* Details */}
                   <div>
-                    <h3 className="text-[17px] font-bold tracking-tight text-[#1c2d40] md:text-[19px]">
+                    <h3 className="text-[17px] font-bold tracking-tight text-[#420001] md:text-[19px]">
                       {item.title}
                     </h3>
 
@@ -291,7 +291,7 @@ export default function Contact() {
                         {item.href ? (
                           <a
                             href={item.href}
-                            className="transition-colors hover:text-[#1c2d40]"
+                            className="transition-colors hover:text-[#420001]"
                           >
                             {line}
                           </a>

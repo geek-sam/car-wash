@@ -86,7 +86,7 @@ function XIcon() {
 
 export default function Footer() {
   return (
-    <footer className="relative overflow-hidden bg-[#06111D] px-6 pb-10 pt-20 text-white md:px-10 md:pt-28">
+    <footer className="relative overflow-hidden bg-[#220001] px-6 pb-10 pt-20 text-white md:px-10 md:pt-28">
       <div className="mx-auto max-w-[1620px]">
         {/* Main Footer Content */}
         <motion.div
@@ -109,7 +109,7 @@ export default function Footer() {
               </h2>
             </a>
 
-            <p className="mt-11 max-w-[390px] text-[15px] leading-[1.9] text-[#8392A5] md:text-[18px]">
+            <p className="mt-11 max-w-[390px] text-[15px] leading-[1.9] text-[#e0c3c3] md:text-[18px]">
               Premium detailing for the rugged luxury lifestyle. Never stop
               playing in mud.
             </p>
@@ -126,7 +126,7 @@ export default function Footer() {
                 <a
                   key={link.label}
                   href={link.href}
-                  className="text-[15px] text-[#8392A5] transition-colors duration-300 hover:translate-x-1 hover:text-white md:text-[18px]"
+                  className="text-[15px] text-[#e0c3c3] transition-colors duration-300 hover:translate-x-1 hover:text-white md:text-[18px]"
                 >
                   {link.label}
                 </a>
@@ -150,7 +150,7 @@ export default function Footer() {
                     href={item.href}
                     target={item.icon === MapPin ? "_blank" : undefined}
                     rel={item.icon === MapPin ? "noreferrer" : undefined}
-                    className="group flex items-start gap-4 text-[#8392A5] transition-colors duration-300 hover:text-white"
+                    className="group flex items-start gap-4 text-[#e0c3c3] transition-colors duration-300 hover:text-white"
                   >
                     <Icon
                       size={26}
@@ -170,7 +170,7 @@ export default function Footer() {
                 href="https://instagram.com/abccarwash"
                 target="_blank"
                 rel="noreferrer"
-                className="group flex items-center gap-4 text-[#8392A5] transition-colors hover:text-white"
+                className="group flex items-center gap-4 text-[#e0c3c3] transition-colors hover:text-white"
               >
                 <Camera size={27} strokeWidth={2} className="text-white" />
                 <span className="text-[15px] md:text-[17px]">@abccarwash</span>
@@ -181,7 +181,7 @@ export default function Footer() {
                 href="https://x.com/abccarwash"
                 target="_blank"
                 rel="noreferrer"
-                className="group flex items-center gap-4 text-[#8392A5] transition-colors hover:text-white"
+                className="group flex items-center gap-4 text-[#e0c3c3] transition-colors hover:text-white"
               >
                 <span className="text-white">
                   <XIcon />
@@ -198,9 +198,9 @@ export default function Footer() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, amount: 0.5 }}
-          className="mt-18 border-t border-[#293746] pt-10 md:mt-24 md:pt-11"
+          className="mt-18 border-t border-[#640001] pt-10 md:mt-24 md:pt-11"
         >
-          <div className="text-center text-[13px] leading-[1.8] text-[#8392A5] md:text-[16px]">
+          <div className="text-center text-[13px] leading-[1.8] text-[#e0c3c3] md:text-[16px]">
             <p>
               © {new Date().getFullYear()} ABC Car Wash. All rights reserved.
             </p>

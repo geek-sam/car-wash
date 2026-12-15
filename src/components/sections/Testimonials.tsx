@@ -147,7 +147,7 @@ function TestimonialCard({
       {/* Stars */}
       <motion.div
         variants={contentItem}
-        className="flex items-center gap-[2px] text-[#101D29]"
+        className="flex items-center gap-[2px] text-[#420001]"
         aria-label={`${testimonial.rating} out of 5 stars`}
       >
         {Array.from({ length: testimonial.rating }).map((_, index) => (
@@ -174,11 +174,11 @@ function TestimonialCard({
         variants={contentItem}
         className="mt-auto flex items-center gap-4 pt-7"
       >
-        <div className="flex h-[50px] w-[50px] shrink-0 items-center justify-center rounded-full bg-[#101D29] text-white">
+        <div className="flex h-[50px] w-[50px] shrink-0 items-center justify-center rounded-full bg-[#420001] text-white">
           <UserRound size={22} strokeWidth={1.8} />
         </div>
 
-        <span className="text-[16px] font-bold text-[#172638]">
+        <span className="text-[16px] font-bold text-[#420001]">
           {testimonial.name}
         </span>
       </motion.div>
@@ -202,7 +202,7 @@ export default function Testimonials() {
         >
           <motion.h2
             variants={headingItem}
-            className="text-[38px] font-bold tracking-[-0.045em] text-[#1C2D40] md:text-[58px] lg:text-[68px]"
+            className="text-[38px] font-bold tracking-[-0.045em] text-[#420001] md:text-[58px] lg:text-[68px]"
           >
             What Our Enthusiasts Say
           </motion.h2>

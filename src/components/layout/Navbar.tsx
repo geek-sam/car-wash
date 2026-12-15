@@ -80,8 +80,8 @@ export default function Navbar() {
               onClick={() => setActiveLink(link.label)}
               className={`whitespace-nowrap rounded-full px-4 py-3 text-[12px] font-medium transition-all duration-300 ${
                 activeLink === link.label
-                  ? "bg-[#192a39] text-white"
-                  : "text-[#282828] hover:bg-neutral-100"
+                  ? "bg-[#420001] text-white"
+                  : "text-[#420001] hover:bg-red-100"
               }`}
             >
               {link.label}
@@ -91,7 +91,7 @@ export default function Navbar() {
           {/* Contact */}
           <a
             href="#contact"
-            className="ml-2 flex h-[56px] items-center gap-2 rounded-full bg-black py-1 pl-2 pr-6 text-white transition-all duration-300 hover:bg-[#192a39]"
+            className="ml-2 flex h-[56px] items-center gap-2 rounded-full bg-black py-1 pl-2 pr-6 text-white transition-all duration-300 hover:bg-[#720001]"
           >
             <span className="flex h-[44px] w-[44px] items-center justify-center rounded-full bg-white text-black">
               <Send size={17} fill="currentColor" />
@@ -133,7 +133,7 @@ export default function Navbar() {
                   }}
                   className={`rounded-full px-4 py-3 text-sm ${
                     activeLink === link.label
-                      ? "bg-[#192a39] text-white"
+                      ? "bg-[#ff2a39] text-white"
                       : "text-neutral-800 hover:bg-neutral-100"
                   }`}
                 >

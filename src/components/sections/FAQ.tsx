@@ -73,7 +73,7 @@ export default function FAQ() {
         >
           <motion.h2
             variants={fadeUp}
-            className="text-[42px] font-extrabold tracking-[-0.045em] text-[#1c2d40] md:text-[56px]"
+            className="text-[42px] font-extrabold tracking-[-0.045em] text-[#420001] md:text-[56px]"
           >
             FAQ
           </motion.h2>
@@ -105,7 +105,7 @@ export default function FAQ() {
                   aria-controls={`faq-answer-${index}`}
                   className="flex w-full items-center justify-between gap-5 px-6 py-6 text-left md:px-7 md:py-[25px]"
                 >
-                  <span className="text-[16px] font-extrabold tracking-tight text-[#1c2d40] md:text-[19px]">
+                  <span className="text-[16px] font-extrabold tracking-tight text-[#420001] md:text-[19px]">
                     {faq.question}
                   </span>
 

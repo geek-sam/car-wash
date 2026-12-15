@@ -98,7 +98,7 @@ export default function Philosophy() {
             {/* Heading */}
             <motion.h2
               variants={fadeUp}
-              className="text-[42px] font-extrabold leading-[1.05] tracking-[-0.045em] text-[#1c2d40] md:text-[48px] lg:text-[56px]"
+              className="text-[42px] font-extrabold leading-[1.05] tracking-[-0.045em] text-[#420001] md:text-[48px] lg:text-[56px]"
             >
               OUR PHILOSOPHY
             </motion.h2>
@@ -137,7 +137,7 @@ export default function Philosophy() {
             <motion.a
               variants={fadeUp}
               href="#contact"
-              className="group mt-8 inline-flex items-center gap-3 rounded-full bg-white px-8 py-5 text-[15px] font-semibold text-[#1c2d40] shadow-[0_5px_20px_rgba(0,0,0,0.04)] transition-all duration-300 hover:bg-[#1c2d40] hover:text-white"
+              className="group mt-8 inline-flex items-center outline-[1px] outline-[#420001] gap-3 rounded-full bg-white px-8 py-5 text-[15px] font-semibold text-[#420001] shadow-[0_5px_20px_rgba(0,0,0,0.04)] transition-all duration-300 hover:bg-[#420001] hover:text-white"
             >
               Read Our Story
               <ArrowRight
